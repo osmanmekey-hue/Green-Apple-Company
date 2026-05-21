@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>خدمات IT</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.7;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    /* Header */
+
+    header{
+      background:#0d1b2a;
+      color:#fff;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:26px;
+      font-weight:bold;
+      color:#00b4d8;
+    }
+
+    nav a{
+      color:#fff;
+      margin-right:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#00b4d8;
+    }
+
+    /* Hero Section */
+
+    .hero{
+      background:linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      color:#fff;
+      text-align:center;
+      padding:120px 20px;
+    }
+
+    .hero h1{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#00b4d8;
+      color:#fff;
+      padding:14px 30px;
+      border-radius:8px;
+      transition:0.3s;
+      font-size:18px;
+    }
+
+    .btn:hover{
+      background:#0096c7;
+    }
+
+    /* Services */
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+      font-size:38px;
+      color:#0d1b2a;
+    }
+
+    .services{
+      padding:80px 8%;
+    }
+
+    .services-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .service-card{
+      background:#fff;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 4px 15px rgba(0,0,0,.08);
+      transition:0.3s;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .service-card h3{
+      margin-bottom:15px;
+      color:#0077b6;
+    }
+
+    /* Why Us */
+
+    .why-us{
+      background:#0d1b2a;
+      color:#fff;
+      padding:80px 8%;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .feature{
+      background:#132238;
+      padding:25px;
+      border-radius:12px;
+      text-align:center;
+    }
+
+    /* Contact */
+
+    .contact{
+      padding:80px 8%;
+      background:#fff;
+    }
+
+    form{
+      max-width:700px;
+      margin:auto;
+    }
+
+    input,
+    textarea{
+      width:100%;
+      padding:15px;
+      margin-bottom:20px;
+      border:1px solid #ccc;
+      border-radius:8px;
+      font-size:16px;
+    }
+
+    textarea{
+      height:150px;
+      resize:none;
+    }
+
+    button{
+      background:#0077b6;
+      color:#fff;
+      border:none;
+      padding:15px 30px;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:18px;
+    }
+
+    button:hover{
+      background:#005f8f;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#0d1b2a;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero h1{
+        font-size:35px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <div class="logo">IT Solutions</div>
+
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#services">الخدمات</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+  </header>
+
+  <!-- Hero -->
+
+  <section class="hero">
+
+    <h1>حلول IT احترافية</h1>
+
+    <p>
+      شبكات - دعم فني - كاميرات مراقبة - Cyber Security
+    </p>
+
+    <a href="#contact" class="btn">
+      اطلب خدمة الآن
+    </a>
+
+  </section>
+
+  <!-- Services -->
+
+  <section class="services" id="services">
+
+    <h2 class="section-title">خدماتنا</h2>
+
+    <div class="services-container">
+
+      <div class="service-card">
+        <h3>الدعم الفني</h3>
+        <p>
+          حل مشاكل الكمبيوتر والويندوز والطابعات والشبكات بسرعة واحترافية.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>تركيب الشبكات</h3>
+        <p>
+          تصميم وتنفيذ شبكات داخلية للشركات والمكاتب بأعلى جودة.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>كاميرات المراقبة</h3>
+        <p>
+          تركيب أنظمة مراقبة حديثة للمنازل والشركات وربطها بالموبايل.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>Cyber Security</h3>
+        <p>
+          تأمين الأنظمة والبيانات ضد الاختراق والهجمات الإلكترونية.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Why Us -->
+
+  <section class="why-us" id="why">
+
+    <h2 class="section-title" style="color:white;">
+      لماذا تختارنا ؟
+    </h2>
+
+    <div class="features">
+
+      <div class="feature">
+        <h3>خبرة قوية</h3>
+        <p>سنوات من الخبرة في مجال تكنولوجيا المعلومات.</p>
+      </div>
+
+      <div class="feature">
+        <h3>دعم سريع</h3>
+        <p>استجابة سريعة لحل جميع المشاكل التقنية.</p>
+      </div>
+
+      <div class="feature">
+        <h3>أسعار مناسبة</h3>
+        <p>أفضل جودة مقابل أفضل سعر.</p>
+      </div>
+
+      <div class="feature">
+        <h3>خدمة 24/7</h3>
+        <p>متواجدون لخدمتكم طوال الوقت.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">تواصل معنا</h2>
+
+    <form>
+
+      <input type="text" placeholder="الاسم">
+
+      <input type="tel" placeholder="رقم الهاتف">
+
+      <input type="email" placeholder="البريد الإلكتروني">
+
+      <textarea placeholder="اكتب رسالتك"></textarea>
+
+      <button type="submit">
+        إرسال
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>
+      جميع الحقوق محفوظة © 2026
+    </p>
+
+  </footer>
+
+</body>
+</html>
