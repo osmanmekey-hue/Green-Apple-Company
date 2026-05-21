@@ -337,13 +337,13 @@
 
     <form>
 
-      <input type="text" placeholder="الاسم">
+      <input type="text" placeholder="Osman Mekky>
 
-      <input type="tel" placeholder="رقم الهاتف">
+      <input type="tel" placeholder="0201080397023">
 
-      <input type="email" placeholder="البريد الإلكتروني">
+      <input type="email" placeholder="osman.mekey@gmail.com">
 
-      <textarea placeholder="اكتب رسالتك"></textarea>
+      <textarea placeholder="Nasr City"></textarea>
 
       <button type="submit">
         إرسال
